@@ -1,0 +1,21 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*firebase-adminsdk*.json
+*service-account*.json
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+
+# Local tooling and generated files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.py[cod]
+.venv/
+node_modules/
+.ipynb_checkpoints/
+*.log
