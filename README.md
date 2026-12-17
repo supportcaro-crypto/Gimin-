@@ -13,3 +13,9 @@
 ## Security
 
 لا تضع بيانات الاعتماد في Git.
+
+## الوصول السريع | Quick links
+
+- [مجلد الخدمة](gemini-proxy)
+- [إعدادات الحزمة](gemini-proxy/package.json)
+- [إعدادات النشر](gemini-proxy/vercel.json)
