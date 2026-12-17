@@ -2,20 +2,14 @@
 
 **وسيط Gemini** · SupportCaro
 
-## بنية المشروع | Project layout
+تضم هذه الخدمة نقطة اتصال واحدة داخل [gemini-proxy](gemini-proxy/). إعدادات الاستضافة والحزمة موجودة داخل المجلد نفسه.
 
-- `gemini-proxy/` — مجلد الخدمة، ويضم api وpackage.json وvercel.json.
+## خريطة الخدمة
 
-## Development
+- [معالج الطلبات](gemini-proxy/api/gemini.js)
+- [تعريف الحزمة](gemini-proxy/package.json)
+- [توجيه طلبات Vercel](gemini-proxy/vercel.json)
 
-راجع إعدادات المشروع قبل التشغيل؛ لم تُختبر خطوات النشر.
+## الصيانة
 
-## Security
-
-لا تضع بيانات الاعتماد في Git.
-
-## الوصول السريع | Quick links
-
-- [مجلد الخدمة](gemini-proxy)
-- [إعدادات الحزمة](gemini-proxy/package.json)
-- [إعدادات النشر](gemini-proxy/vercel.json)
+يعتمد النشر على موقع الملفات داخل `gemini-proxy/`. حافظ على جذر الخدمة والمسارات المعرّفة في إعدادات Vercel عند تحديث المعالج. تُدار بيانات الاعتماد من بيئة الاستضافة.

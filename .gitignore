@@ -19,3 +19,13 @@ __pycache__/
 node_modules/
 .ipynb_checkpoints/
 *.log
+
+# Local credentials and exports
+serviceAccountKey.json
+*service_account*.json
+*.pfx
+/secrets.local/
+
+# Generated locally
+.vercel/
+/coverage/
