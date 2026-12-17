@@ -1,0 +1,15 @@
+# Gimin-
+
+**وسيط Gemini** · SupportCaro
+
+## بنية المشروع | Project layout
+
+- `gemini-proxy/` — مجلد الخدمة، ويضم api وpackage.json وvercel.json.
+
+## Development
+
+راجع إعدادات المشروع قبل التشغيل؛ لم تُختبر خطوات النشر.
+
+## Security
+
+لا تضع بيانات الاعتماد في Git.
